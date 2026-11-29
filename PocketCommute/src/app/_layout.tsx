@@ -11,6 +11,7 @@ export default function RootLayout() {
         options={{
           title: "",
           headerShown: true,
+          headerTransparent: false,
         }}
       />
     </Stack>
