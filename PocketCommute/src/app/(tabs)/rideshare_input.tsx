@@ -229,7 +229,7 @@ export default function rideshare() {
         />
         <AddressAutocomplete
           label="Drop-off (red)"
-          placeholder="Enter a destination address"
+          placeholder="Enter a drop-off address"
           autocomplete={fieldState(destination, "destination")}
         />
 
