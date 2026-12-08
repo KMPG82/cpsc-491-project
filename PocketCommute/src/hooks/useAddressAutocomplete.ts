@@ -1,14 +1,19 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from "react";
 
-import type { Location } from '@/types/location';
-import { searchAddresses, type AddressSearchOptions } from '@/utilities/geoapify';
+import type { Location } from "@/types/location";
+import {
+  searchAddresses,
+  type AddressSearchOptions,
+} from "@/utilities/geoapify";
 
-export function useAddressAutocomplete(
-  { proximity }: Pick<AddressSearchOptions, 'proximity'> = {},
-) {
-  const [text, setText] = useState('');
+export function useAddressAutocomplete({
+  proximity,
+}: Pick<AddressSearchOptions, "proximity"> = {}) {
+  const [text, setText] = useState("");
   const [suggestions, setSuggestions] = useState<Location[]>([]);
-  const [selectedLocation, setSelectedLocation] = useState<Location | null>(null);
+  const [selectedLocation, setSelectedLocation] = useState<Location | null>(
+    null,
+  );
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [hasSearched, setHasSearched] = useState(false);
@@ -25,25 +30,31 @@ export function useAddressAutocomplete(
     controller.current = null;
   }, []);
 
-  const onChangeText = useCallback((value: string) => {
-    cancel();
-    setText(value);
-    setSelectedLocation(null);
-    setSuggestions([]);
-    setError(null);
-    setHasSearched(false);
-    setLoading(!!value.trim());
-  }, [cancel]);
+  const onChangeText = useCallback(
+    (value: string) => {
+      cancel();
+      setText(value);
+      setSelectedLocation(null);
+      setSuggestions([]);
+      setError(null);
+      setHasSearched(false);
+      setLoading(!!value.trim());
+    },
+    [cancel],
+  );
 
-  const selectSuggestion = useCallback((location: Location) => {
-    cancel();
-    setSelectedLocation(location);
-    setText(location.formattedAddress);
-    setSuggestions([]);
-    setLoading(false);
-    setError(null);
-    setHasSearched(false);
-  }, [cancel]);
+  const selectSuggestion = useCallback(
+    (location: Location) => {
+      cancel();
+      setSelectedLocation(location);
+      setText(location.formattedAddress);
+      setSuggestions([]);
+      setLoading(false);
+      setError(null);
+      setHasSearched(false);
+    },
+    [cancel],
+  );
 
   const latitude = proximity?.latitude;
   const longitude = proximity?.longitude;
@@ -62,17 +73,34 @@ export function useAddressAutocomplete(
       try {
         const results = await searchAddresses(text, {
           signal: requestController.signal,
-          proximity: latitude !== undefined && longitude !== undefined
-            ? { latitude, longitude } : undefined,
+          proximity:
+            latitude !== undefined && longitude !== undefined
+              ? { latitude, longitude }
+              : undefined,
         });
-        if (requestVersion !== version.current || requestController.signal.aborted) return;
+        if (
+          requestVersion !== version.current ||
+          requestController.signal.aborted
+        )
+          return;
         setSuggestions(results.slice(0, 5));
         setHasSearched(true);
       } catch (cause) {
-        if (requestVersion !== version.current || requestController.signal.aborted) return;
-        setError(cause instanceof Error ? cause.message : 'Address search failed. Please try again.');
+        if (
+          requestVersion !== version.current ||
+          requestController.signal.aborted
+        )
+          return;
+        setError(
+          cause instanceof Error
+            ? cause.message
+            : "Address search failed. Please try again.",
+        );
       } finally {
-        if (requestVersion === version.current && !requestController.signal.aborted) {
+        if (
+          requestVersion === version.current &&
+          !requestController.signal.aborted
+        ) {
           setLoading(false);
         }
       }
@@ -83,7 +111,18 @@ export function useAddressAutocomplete(
   // Also covers unmounts when the search effect has no active request.
   useEffect(() => cancel, [cancel]);
 
-  return { text, onChangeText, suggestions, selectedLocation, selectSuggestion, loading, error, hasSearched };
+  return {
+    text,
+    onChangeText,
+    suggestions,
+    selectedLocation,
+    selectSuggestion,
+    loading,
+    error,
+    hasSearched,
+  };
 }
 
-export type AddressAutocompleteState = ReturnType<typeof useAddressAutocomplete>;
+export type AddressAutocompleteState = ReturnType<
+  typeof useAddressAutocomplete
+>;

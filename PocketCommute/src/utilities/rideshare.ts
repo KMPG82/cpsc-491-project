@@ -1,6 +1,6 @@
-import * as Linking from 'expo-linking';
+import * as Linking from "expo-linking";
 
-import type { Location } from '@/types/location';
+import type { Location } from "@/types/location";
 
 type RideUrls = {
   app: string;
@@ -11,7 +11,7 @@ const enc = encodeURIComponent;
 
 export function uberUrls(pickup: Location, destination: Location): RideUrls {
   const query =
-    'action=setPickup' +
+    "action=setPickup" +
     `&pickup[latitude]=${pickup.latitude}&pickup[longitude]=${pickup.longitude}` +
     `&pickup[nickname]=${enc(pickup.formattedAddress)}` +
     `&pickup[formatted_address]=${enc(pickup.formattedAddress)}` +
