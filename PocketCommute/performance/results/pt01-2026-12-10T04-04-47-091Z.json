@@ -1,0 +1,146 @@
+{
+  "test": "PT-01",
+  "startedAt": "2026-12-10T04:04:47.091Z",
+  "completedAt": "2026-12-10T04:05:13.871Z",
+  "localTimezone": "America/Los_Angeles",
+  "query": "800 N State College Blvd, Fullerton, CA",
+  "plannedRuns": 10,
+  "actualRuns": 10,
+  "environment": {
+    "node": "v26.11.1",
+    "os": "Darwin",
+    "release": "25.6.0",
+    "architecture": "arm64",
+    "expo": "58.1.0",
+    "commit": "ffc6baf7c91d38eb88fc515f1499284ef4bc464e"
+  },
+  "keyPresent": true,
+  "status": "executed",
+  "methodology": "Production searchAddresses transpiled in memory; Expo Constants receives resolved app config. Node fetch, monotonic performance.now, sequential calls, 1000 ms between calls, 15000 ms request timeout, no warmup. Completion includes body parsing and normalization. Node network timings are not iPhone timings. No proximity bias; production US/en filters retained.",
+  "successfulCalls": {
+    "count": 10,
+    "averageMs": 1774.1507417999997,
+    "minimumMs": 1253.8088340000004,
+    "maximumMs": 2343.3111249999993
+  },
+  "allAttempts": {
+    "count": 10,
+    "averageMs": 1774.1507417999997,
+    "minimumMs": 1253.8088340000004,
+    "maximumMs": 2343.3111249999993
+  },
+  "successRate": 1,
+  "rows": [
+    {
+      "run": 1,
+      "completionMs": 1775.523458,
+      "success": true,
+      "resultCount": 1,
+      "error": null,
+      "headersMs": 1768.6469169999998,
+      "bodyMs": 1775.4133749999999,
+      "httpStatus": 200,
+      "networkErrorCode": null
+    },
+    {
+      "run": 2,
+      "completionMs": 1818.8500840000002,
+      "success": true,
+      "resultCount": 1,
+      "error": null,
+      "headersMs": 1818.0982079999999,
+      "bodyMs": 1818.7627500000003,
+      "httpStatus": 200,
+      "networkErrorCode": null
+    },
+    {
+      "run": 3,
+      "completionMs": 1253.8088340000004,
+      "success": true,
+      "resultCount": 1,
+      "error": null,
+      "headersMs": 1253.1037499999993,
+      "bodyMs": 1253.7538339999992,
+      "httpStatus": 200,
+      "networkErrorCode": null
+    },
+    {
+      "run": 4,
+      "completionMs": 2343.3111249999993,
+      "success": true,
+      "resultCount": 1,
+      "error": null,
+      "headersMs": 2342.4302499999994,
+      "bodyMs": 2343.248625,
+      "httpStatus": 200,
+      "networkErrorCode": null
+    },
+    {
+      "run": 5,
+      "completionMs": 2150.8612080000003,
+      "success": true,
+      "resultCount": 1,
+      "error": null,
+      "headersMs": 2150.0907499999994,
+      "bodyMs": 2150.8079589999998,
+      "httpStatus": 200,
+      "networkErrorCode": null
+    },
+    {
+      "run": 6,
+      "completionMs": 1881.2231659999998,
+      "success": true,
+      "resultCount": 1,
+      "error": null,
+      "headersMs": 1880.4052080000001,
+      "bodyMs": 1881.1616250000006,
+      "httpStatus": 200,
+      "networkErrorCode": null
+    },
+    {
+      "run": 7,
+      "completionMs": 1796.195584000001,
+      "success": true,
+      "resultCount": 1,
+      "error": null,
+      "headersMs": 1795.6903330000023,
+      "bodyMs": 1796.1105830000015,
+      "httpStatus": 200,
+      "networkErrorCode": null
+    },
+    {
+      "run": 8,
+      "completionMs": 1498.6863750000011,
+      "success": true,
+      "resultCount": 1,
+      "error": null,
+      "headersMs": 1497.7799579999992,
+      "bodyMs": 1498.608833000002,
+      "httpStatus": 200,
+      "networkErrorCode": null
+    },
+    {
+      "run": 9,
+      "completionMs": 1500.883708999998,
+      "success": true,
+      "resultCount": 1,
+      "error": null,
+      "headersMs": 1499.9307909999989,
+      "bodyMs": 1500.804666,
+      "httpStatus": 200,
+      "networkErrorCode": null
+    },
+    {
+      "run": 10,
+      "completionMs": 1722.1638749999984,
+      "success": true,
+      "resultCount": 1,
+      "error": null,
+      "headersMs": 1721.060666999998,
+      "bodyMs": 1722.0989169999993,
+      "httpStatus": 200,
+      "networkErrorCode": null
+    }
+  ],
+  "networkContext": "network-enabled execution; network type/provider not measured"
+}

@@ -1,0 +1,101 @@
+{
+  "test": "PT-01",
+  "startedAt": "2026-12-10T04:04:09.472Z",
+  "completedAt": "2026-12-10T04:04:18.525Z",
+  "localTimezone": "America/Los_Angeles",
+  "query": "800 N State College Blvd, Fullerton, CA",
+  "plannedRuns": 10,
+  "actualRuns": 10,
+  "environment": {
+    "node": "v26.11.1",
+    "os": "Darwin",
+    "release": "25.6.0",
+    "architecture": "arm64",
+    "expo": "58.1.0",
+    "commit": "ffc6baf7c91d38eb88fc515f1499284ef4bc464e"
+  },
+  "keyPresent": true,
+  "status": "invalid_harness_run",
+  "methodology": "Production searchAddresses transpiled in memory; Expo Constants receives resolved app config. Node fetch, monotonic performance.now, sequential calls, 1000 ms between calls, 15000 ms request timeout, no warmup. Completion includes body parsing and normalization. Node network timings are not iPhone timings. No proximity bias; production US/en filters retained.",
+  "successfulCalls": null,
+  "allAttempts": {
+    "count": 10,
+    "averageMs": 0.09821250000016164,
+    "minimumMs": 0.044208000000026004,
+    "maximumMs": 0.14237500000035652
+  },
+  "successRate": 0,
+  "rows": [
+    {
+      "run": 1,
+      "completionMs": 0.13824999999999932,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED"
+    },
+    {
+      "run": 2,
+      "completionMs": 0.044208000000026004,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED"
+    },
+    {
+      "run": 3,
+      "completionMs": 0.05162500000005821,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED"
+    },
+    {
+      "run": 4,
+      "completionMs": 0.08845900000005713,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED"
+    },
+    {
+      "run": 5,
+      "completionMs": 0.13595800000075542,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED"
+    },
+    {
+      "run": 6,
+      "completionMs": 0.06429200000002311,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED"
+    },
+    {
+      "run": 7,
+      "completionMs": 0.08920799999941664,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED"
+    },
+    {
+      "run": 8,
+      "completionMs": 0.09379200000057608,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED"
+    },
+    {
+      "run": 9,
+      "completionMs": 0.14237500000035652,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED"
+    },
+    {
+      "run": 10,
+      "completionMs": 0.13395800000034797,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED"
+    }
+  ],
+  "limitation": "Initial Constants adapter had an interop error. No network requests occurred. Exclude all rows from PT-01 statistics."
+}

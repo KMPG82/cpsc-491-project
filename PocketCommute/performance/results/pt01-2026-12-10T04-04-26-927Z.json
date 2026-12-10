@@ -1,0 +1,141 @@
+{
+  "test": "PT-01",
+  "startedAt": "2026-12-10T04:04:26.927Z",
+  "completedAt": "2026-12-10T04:04:36.019Z",
+  "localTimezone": "America/Los_Angeles",
+  "query": "800 N State College Blvd, Fullerton, CA",
+  "plannedRuns": 10,
+  "actualRuns": 10,
+  "environment": {
+    "node": "v26.11.1",
+    "os": "Darwin",
+    "release": "25.6.0",
+    "architecture": "arm64",
+    "expo": "58.1.0",
+    "commit": "ffc6baf7c91d38eb88fc515f1499284ef4bc464e"
+  },
+  "keyPresent": true,
+  "status": "executed",
+  "methodology": "Production searchAddresses transpiled in memory; Expo Constants receives resolved app config. Node fetch, monotonic performance.now, sequential calls, 1000 ms between calls, 15000 ms request timeout, no warmup. Completion includes body parsing and normalization. Node network timings are not iPhone timings. No proximity bias; production US/en filters retained.",
+  "successfulCalls": null,
+  "allAttempts": {
+    "count": 10,
+    "averageMs": 5.114845799999955,
+    "minimumMs": 1.8013750000000073,
+    "maximumMs": 17.943666000000007
+  },
+  "successRate": 0,
+  "rows": [
+    {
+      "run": 1,
+      "completionMs": 17.943666000000007,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED",
+      "headersMs": null,
+      "bodyMs": null,
+      "httpStatus": null,
+      "networkErrorCode": "ENOTFOUND"
+    },
+    {
+      "run": 2,
+      "completionMs": 1.8013750000000073,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED",
+      "headersMs": null,
+      "bodyMs": null,
+      "httpStatus": null,
+      "networkErrorCode": "ENOTFOUND"
+    },
+    {
+      "run": 3,
+      "completionMs": 4.085333999999875,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED",
+      "headersMs": null,
+      "bodyMs": null,
+      "httpStatus": null,
+      "networkErrorCode": "ENOTFOUND"
+    },
+    {
+      "run": 4,
+      "completionMs": 5.449957999999697,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED",
+      "headersMs": null,
+      "bodyMs": null,
+      "httpStatus": null,
+      "networkErrorCode": "ENOTFOUND"
+    },
+    {
+      "run": 5,
+      "completionMs": 3.580667000000176,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED",
+      "headersMs": null,
+      "bodyMs": null,
+      "httpStatus": null,
+      "networkErrorCode": "ENOTFOUND"
+    },
+    {
+      "run": 6,
+      "completionMs": 3.6888749999998254,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED",
+      "headersMs": null,
+      "bodyMs": null,
+      "httpStatus": null,
+      "networkErrorCode": "ENOTFOUND"
+    },
+    {
+      "run": 7,
+      "completionMs": 3.5356250000004366,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED",
+      "headersMs": null,
+      "bodyMs": null,
+      "httpStatus": null,
+      "networkErrorCode": "ENOTFOUND"
+    },
+    {
+      "run": 8,
+      "completionMs": 3.4441249999999854,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED",
+      "headersMs": null,
+      "bodyMs": null,
+      "httpStatus": null,
+      "networkErrorCode": "ENOTFOUND"
+    },
+    {
+      "run": 9,
+      "completionMs": 3.6423750000003565,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED",
+      "headersMs": null,
+      "bodyMs": null,
+      "httpStatus": null,
+      "networkErrorCode": "ENOTFOUND"
+    },
+    {
+      "run": 10,
+      "completionMs": 3.976457999999184,
+      "success": false,
+      "resultCount": null,
+      "error": "REQUEST_FAILED",
+      "headersMs": null,
+      "bodyMs": null,
+      "httpStatus": null,
+      "networkErrorCode": "ENOTFOUND"
+    }
+  ],
+  "networkContext": "restricted sandbox; DNS failed"
+}

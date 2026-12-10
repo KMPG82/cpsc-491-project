@@ -1,0 +1,3856 @@
+{
+  "test": "PT-02",
+  "startedAt": "2026-12-10T04:12:40.832Z",
+  "completedAt": "2026-12-10T04:13:28.121Z",
+  "configuredDelayMs": 500,
+  "environment": {
+    "node": "v26.11.1",
+    "os": "Darwin",
+    "release": "25.6.0",
+    "architecture": "arm64",
+    "react": "19.3.0",
+    "renderer": "19.3.0",
+    "commit": "ffc6baf7c91d38eb88fc515f1499284ef4bc464e",
+    "sourceSha256": "e69530b03609d8b8e193441a3567f4b6f2b4a4ad92c7b8a1ac327d087524777c"
+  },
+  "methodology": "Actual hook, real React renderer, real setTimeout and performance.now, fixed undefined proximity, fresh mount per trial, no StrictMode. Controlled search mock with no Geoapify traffic. Late mock responses ignore abort; the hook receives real AbortSignal and retains both guards. Test-renderer commit snapshots are not native UI rendering. Polling at 10 ms observes calls but timestamps are captured inside the mock search entry.",
+  "summaries": {
+    "A": {
+      "runs": 10,
+      "successes": 10,
+      "successRate": 1,
+      "totalRequests": 10,
+      "observedDebounce": {
+        "count": 10,
+        "averageMs": 500.89073340000004,
+        "minimumMs": 500.273917,
+        "maximumMs": 501.60024999999973
+      },
+      "scenarioDuration": {
+        "count": 10,
+        "averageMs": 617.6774417,
+        "minimumMs": 610.9028330000001,
+        "maximumMs": 642.7909579999999
+      }
+    },
+    "B": {
+      "runs": 10,
+      "successes": 10,
+      "successRate": 1,
+      "totalRequests": 10,
+      "observedDebounce": {
+        "count": 10,
+        "averageMs": 500.8637917000001,
+        "minimumMs": 500.169417000001,
+        "maximumMs": 501.35829100000046
+      },
+      "scenarioDuration": {
+        "count": 10,
+        "averageMs": 913.6500126000003,
+        "minimumMs": 908.5757090000006,
+        "maximumMs": 918.0680000000002
+      }
+    },
+    "C": {
+      "runs": 10,
+      "successes": 10,
+      "successRate": 1,
+      "totalRequests": 20,
+      "observedDebounce": null,
+      "scenarioDuration": {
+        "count": 10,
+        "averageMs": 1223.003004399999,
+        "minimumMs": 1209.7291669999977,
+        "maximumMs": 1241.5499999999993
+      }
+    },
+    "D": {
+      "runs": 10,
+      "successes": 10,
+      "successRate": 1,
+      "totalRequests": 10,
+      "observedDebounce": null,
+      "scenarioDuration": {
+        "count": 10,
+        "averageMs": 1213.7144628,
+        "minimumMs": 1208.3440840000003,
+        "maximumMs": 1217.9683339999974
+      }
+    },
+    "E": {
+      "runs": 10,
+      "successes": 10,
+      "successRate": 1,
+      "totalRequests": 0,
+      "observedDebounce": null,
+      "scenarioDuration": {
+        "count": 10,
+        "averageMs": 759.8878457999992,
+        "minimumMs": 757.0425830000022,
+        "maximumMs": 762.4677079999965
+      }
+    }
+  },
+  "rows": [
+    {
+      "case": "A",
+      "run": 1,
+      "success": true,
+      "failure": null,
+      "durationMs": 642.7909579999999,
+      "observedDebounceMs": 500.273917,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800 N",
+          "timeMs": 27.80791599999999,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 528.081833,
+          "abortedMs": 642.64625,
+          "resolvedMs": 528.262208
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 27.390165999999994,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 28.138041,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 28.306083,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 540.2104579999999,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "A",
+      "run": 2,
+      "success": true,
+      "failure": null,
+      "durationMs": 625.3359580000001,
+      "observedDebounceMs": 500.648375,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800 N",
+          "timeMs": 15.613875000000007,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 516.26225,
+          "abortedMs": 625.207958,
+          "resolvedMs": 516.3077499999999
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 15.124332999999979,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 15.861125000000015,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 16.036166999999978,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 523.459167,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "A",
+      "run": 3,
+      "success": true,
+      "failure": null,
+      "durationMs": 619.045208,
+      "observedDebounceMs": 500.823709,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800 N",
+          "timeMs": 9.368458000000146,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 510.19216700000015,
+          "abortedMs": 618.938042,
+          "resolvedMs": 510.24858300000005
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 9.249458000000004,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 9.525041999999985,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 9.6215830000001,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 517.487625,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "A",
+      "run": 4,
+      "success": true,
+      "failure": null,
+      "durationMs": 612.7984590000001,
+      "observedDebounceMs": 501.60024999999973,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800 N",
+          "timeMs": 8.975584000000026,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 510.57583399999976,
+          "abortedMs": 612.6944589999998,
+          "resolvedMs": 510.6414169999998
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 8.841625000000022,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 9.069749999999885,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 9.147624999999834,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 511.03674999999976,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "A",
+      "run": 5,
+      "success": true,
+      "failure": null,
+      "durationMs": 614.9287499999996,
+      "observedDebounceMs": 501.33795800000007,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800 N",
+          "timeMs": 8.858166999999867,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 510.19612499999994,
+          "abortedMs": 614.8244589999999,
+          "resolvedMs": 510.2630419999996
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 8.705041999999594,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 8.963333999999577,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 9.080124999999953,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 513.9802919999997,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "A",
+      "run": 6,
+      "success": true,
+      "failure": null,
+      "durationMs": 611.640292,
+      "observedDebounceMs": 500.8511669999998,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800 N",
+          "timeMs": 7.355917000000318,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 508.2070840000001,
+          "abortedMs": 611.5782920000001,
+          "resolvedMs": 508.2781250000003
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 7.251166999999896,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.422500000000127,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.492166999999881,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 511.0140000000001,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "A",
+      "run": 7,
+      "success": true,
+      "failure": null,
+      "durationMs": 614.0858750000002,
+      "observedDebounceMs": 501.0556250000004,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800 N",
+          "timeMs": 6.185207999999875,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 507.2408330000003,
+          "abortedMs": 613.9905830000002,
+          "resolvedMs": 507.305167
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.113749999999982,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.250999999999749,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.3136249999997744,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 512.2863329999996,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "A",
+      "run": 8,
+      "success": true,
+      "failure": null,
+      "durationMs": 612.3373339999998,
+      "observedDebounceMs": 500.63504099999955,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800 N",
+          "timeMs": 9.566084000000046,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 510.2011249999996,
+          "abortedMs": 612.2600839999996,
+          "resolvedMs": 510.2600000000002
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 8.237374999999702,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 9.720209000000068,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 9.802584000000024,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 510.59791700000005,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "A",
+      "run": 9,
+      "success": true,
+      "failure": null,
+      "durationMs": 610.9028330000001,
+      "observedDebounceMs": 500.66370800000004,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800 N",
+          "timeMs": 8.245750000000044,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 508.9094580000001,
+          "abortedMs": 610.7742080000007,
+          "resolvedMs": 508.98304200000075
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 8.130083000000013,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 8.315167000000656,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 8.387917000000016,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 509.2171250000001,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "A",
+      "run": 10,
+      "success": true,
+      "failure": null,
+      "durationMs": 612.9087500000005,
+      "observedDebounceMs": 501.01758400000017,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800 N",
+          "timeMs": 8.160249999999905,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 509.1778340000001,
+          "abortedMs": 612.8793340000002,
+          "resolvedMs": 509.20791700000063
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 8.044167000000016,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 8.240166999999929,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 8.306500000000597,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 511.6344170000002,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "run": 1,
+      "success": true,
+      "failure": null,
+      "durationMs": 913.7541250000004,
+      "observedDebounceMs": 500.5862499999994,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "8",
+          "timeMs": 4.395666999999776,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "80",
+          "timeMs": 103.80816700000014,
+          "targetOffsetMs": 100
+        },
+        {
+          "query": "800",
+          "timeMs": 204.20424999999977,
+          "targetOffsetMs": 200
+        },
+        {
+          "query": "800 N",
+          "timeMs": 303.8719170000004,
+          "targetOffsetMs": 300
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 804.4581669999998,
+          "abortedMs": 913.6942079999999,
+          "resolvedMs": 804.5316670000002
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 2.5691249999999854,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 4.557958000000326,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 4.631875000000036,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 104.02979200000027,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 104.0791250000002,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 204.34212500000012,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 204.39183299999968,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 304.0104170000004,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 304.07133299999987,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 812.7783749999999,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "run": 2,
+      "success": true,
+      "failure": null,
+      "durationMs": 912.8222919999998,
+      "observedDebounceMs": 501.2085420000003,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "8",
+          "timeMs": 6.664458000000195,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "80",
+          "timeMs": 105.90266700000029,
+          "targetOffsetMs": 100
+        },
+        {
+          "query": "800",
+          "timeMs": 206.4839579999998,
+          "targetOffsetMs": 200
+        },
+        {
+          "query": "800 N",
+          "timeMs": 306.02199999999993,
+          "targetOffsetMs": 300
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 807.2305420000002,
+          "abortedMs": 912.7597919999998,
+          "resolvedMs": 807.2871669999995
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 5.433124999999563,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.745499999999993,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.794417000000067,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 106.18199999999979,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 106.27708299999995,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 206.81024999999954,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 206.89620800000012,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 306.48520800000006,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 306.59841700000015,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 811.0491670000001,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "run": 3,
+      "success": true,
+      "failure": null,
+      "durationMs": 918.0680000000002,
+      "observedDebounceMs": 500.83979200000067,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "8",
+          "timeMs": 9.01141699999971,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "80",
+          "timeMs": 108.45745799999986,
+          "targetOffsetMs": 100
+        },
+        {
+          "query": "800",
+          "timeMs": 208.06137500000023,
+          "targetOffsetMs": 200
+        },
+        {
+          "query": "800 N",
+          "timeMs": 308.2883329999995,
+          "targetOffsetMs": 300
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 809.1281250000002,
+          "abortedMs": 917.9825419999988,
+          "resolvedMs": 809.1708329999992
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 7.664499999999862,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 9.21691699999974,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 9.30304199999955,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 108.82237499999883,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 108.91858299999967,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 208.36570800000027,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 208.44733299999916,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 308.72958299999937,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 308.82674999999927,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 816.3168329999999,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "run": 4,
+      "success": true,
+      "failure": null,
+      "durationMs": 913.8856670000005,
+      "observedDebounceMs": 501.1607499999991,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "8",
+          "timeMs": 10.189749999999549,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "80",
+          "timeMs": 109.60275000000001,
+          "targetOffsetMs": 100
+        },
+        {
+          "query": "800",
+          "timeMs": 209.01637499999924,
+          "targetOffsetMs": 200
+        },
+        {
+          "query": "800 N",
+          "timeMs": 309.9040420000001,
+          "targetOffsetMs": 300
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 811.0647919999992,
+          "abortedMs": 913.8099590000002,
+          "resolvedMs": 811.1060419999994
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 8.879249999999956,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 10.310708999999406,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 10.393292000000656,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 110.08570900000086,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 110.2046250000003,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 209.51366699999926,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 209.6610839999994,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 310.2815840000003,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 310.3665839999994,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 812.6467499999999,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "run": 5,
+      "success": true,
+      "failure": null,
+      "durationMs": 914.828375000001,
+      "observedDebounceMs": 501.2440409999999,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "8",
+          "timeMs": 8.588583000000654,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "80",
+          "timeMs": 108.02129200000127,
+          "targetOffsetMs": 100
+        },
+        {
+          "query": "800",
+          "timeMs": 206.66008300000067,
+          "targetOffsetMs": 200
+        },
+        {
+          "query": "800 N",
+          "timeMs": 308.3537920000017,
+          "targetOffsetMs": 300
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 809.5978330000016,
+          "abortedMs": 914.7759580000002,
+          "resolvedMs": 809.6411670000016
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 7.265833000001294,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 8.791292000001704,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 8.871958000001541,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 108.32191700000112,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 108.39520800000173,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.0687080000007,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.16891700000087,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 308.6605000000018,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 308.74237500000163,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 813.2970420000001,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "run": 6,
+      "success": true,
+      "failure": null,
+      "durationMs": 910.8942920000009,
+      "observedDebounceMs": 501.35829100000046,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "8",
+          "timeMs": 7.873584000000847,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "80",
+          "timeMs": 107.25766699999986,
+          "targetOffsetMs": 100
+        },
+        {
+          "query": "800",
+          "timeMs": 207.07308399999965,
+          "targetOffsetMs": 200
+        },
+        {
+          "query": "800 N",
+          "timeMs": 307.77620899999965,
+          "targetOffsetMs": 300
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 809.1345000000001,
+          "abortedMs": 910.8341670000009,
+          "resolvedMs": 809.1626670000005
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.607208999999784,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.968958999999813,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 8.044959000000745,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 107.73637500000041,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 107.86050000000068,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.50466699999924,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.62654199999997,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 308.14487499999996,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 308.24012500000026,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 809.3860839999998,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "run": 7,
+      "success": true,
+      "failure": null,
+      "durationMs": 918.0566660000004,
+      "observedDebounceMs": 500.67612499999996,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "8",
+          "timeMs": 7.3104999999995925,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "80",
+          "timeMs": 106.60870799999975,
+          "targetOffsetMs": 100
+        },
+        {
+          "query": "800",
+          "timeMs": 207.14054100000067,
+          "targetOffsetMs": 200
+        },
+        {
+          "query": "800 N",
+          "timeMs": 306.6030410000003,
+          "targetOffsetMs": 300
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 807.2791660000003,
+          "abortedMs": 917.996416,
+          "resolvedMs": 807.3092909999996
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.060332999999446,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.396957999999358,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.454374999999345,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 106.8852910000005,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 106.96429100000023,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.46950000000106,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.54574999999932,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 306.94033300000046,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 307.02750000000015,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 816.5867909999997,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "run": 8,
+      "success": true,
+      "failure": null,
+      "durationMs": 916.3448750000007,
+      "observedDebounceMs": 500.169417000001,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "8",
+          "timeMs": 8.001250000001164,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "80",
+          "timeMs": 107.29662500000086,
+          "targetOffsetMs": 100
+        },
+        {
+          "query": "800",
+          "timeMs": 206.9272090000013,
+          "targetOffsetMs": 200
+        },
+        {
+          "query": "800 N",
+          "timeMs": 307.57537500000035,
+          "targetOffsetMs": 300
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 807.7447920000013,
+          "abortedMs": 916.2902090000007,
+          "resolvedMs": 807.7747920000002
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.702500000001237,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 8.097999999999956,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 8.151417000000947,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 107.67025000000103,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 107.76108399999976,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.32837500000096,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.4147499999999,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 307.97604200000023,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 308.07166700000016,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 814.8279170000005,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "run": 9,
+      "success": true,
+      "failure": null,
+      "durationMs": 909.2701249999991,
+      "observedDebounceMs": 500.5446670000001,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "8",
+          "timeMs": 7.629790999999386,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "80",
+          "timeMs": 106.78695799999878,
+          "targetOffsetMs": 100
+        },
+        {
+          "query": "800",
+          "timeMs": 207.42612499999996,
+          "targetOffsetMs": 200
+        },
+        {
+          "query": "800 N",
+          "timeMs": 306.9719159999986,
+          "targetOffsetMs": 300
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 807.5165829999987,
+          "abortedMs": 909.2151249999988,
+          "resolvedMs": 807.5540829999991
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.292249999998603,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.795374999999694,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.860541000000012,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 107.11495800000012,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 107.24362499999916,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.7637079999986,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.84129099999882,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 307.2455829999999,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 307.34579099999974,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 807.781665999999,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "run": 10,
+      "success": true,
+      "failure": null,
+      "durationMs": 908.5757090000006,
+      "observedDebounceMs": 500.85004200000003,
+      "requestCount": 1,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "8",
+          "timeMs": 7.06708400000025,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "80",
+          "timeMs": 106.37058400000024,
+          "targetOffsetMs": 100
+        },
+        {
+          "query": "800",
+          "timeMs": 206.83158399999957,
+          "targetOffsetMs": 200
+        },
+        {
+          "query": "800 N",
+          "timeMs": 305.92316700000083,
+          "targetOffsetMs": 300
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "800 N",
+          "startMs": 806.7732090000009,
+          "abortedMs": 908.5157090000012,
+          "resolvedMs": 806.8072919999995
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 5.820125000000189,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.156334000001152,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.213166999999885,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 106.64033399999971,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 106.70850000000064,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.11304200000086,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 207.1906250000011,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 306.10495900000024,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 306.2141670000001,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 807.0317919999998,
+          "suggestions": [
+            "800 N"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "run": 1,
+      "success": true,
+      "failure": null,
+      "durationMs": 1241.5499999999993,
+      "observedDebounceMs": null,
+      "requestCount": 2,
+      "selectedMs": null,
+      "newerResolvedMs": 1038.6893329999984,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 26.208208000000013,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "NEW",
+          "timeMs": 532.5869579999999,
+          "targetOffsetMs": null
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 526.8179170000003,
+          "abortedMs": 532.7147919999989,
+          "resolvedMs": 1139.9032079999997
+        },
+        {
+          "query": "NEW",
+          "startMs": 1034.0244999999995,
+          "abortedMs": 1241.4559169999993,
+          "resolvedMs": 1038.6893329999984
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 23.66766699999971,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 26.314166999998633,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 26.365374999999403,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 532.9974169999987,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 533.0839999999989,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 1038.9066249999996,
+          "suggestions": [
+            "NEW"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "run": 2,
+      "success": true,
+      "failure": null,
+      "durationMs": 1223.6142089999994,
+      "observedDebounceMs": null,
+      "requestCount": 2,
+      "selectedMs": null,
+      "newerResolvedMs": 1020.9653749999998,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 5.8194169999987935,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "NEW",
+          "timeMs": 516.7564590000002,
+          "targetOffsetMs": null
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 506.6365420000002,
+          "abortedMs": 516.8308749999997,
+          "resolvedMs": 1122.3367089999992
+        },
+        {
+          "query": "NEW",
+          "startMs": 1017.4906249999985,
+          "abortedMs": 1223.5581669999992,
+          "resolvedMs": 1020.9653749999998
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 5.738792000000103,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 5.879624999997759,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 5.93170900000041,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 517.0249999999978,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 517.1291669999991,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 1021.1790000000001,
+          "suggestions": [
+            "NEW"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "run": 3,
+      "success": true,
+      "failure": null,
+      "durationMs": 1211.539667000001,
+      "observedDebounceMs": null,
+      "requestCount": 2,
+      "selectedMs": null,
+      "newerResolvedMs": 1008.1499590000021,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 6.522750000000087,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "NEW",
+          "timeMs": 506.93095900000117,
+          "targetOffsetMs": null
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 506.86604200000147,
+          "abortedMs": 506.98895900000207,
+          "resolvedMs": 1109.537209000002
+        },
+        {
+          "query": "NEW",
+          "startMs": 1008.0685000000012,
+          "abortedMs": 1211.4541670000035,
+          "resolvedMs": 1008.1499590000021
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.433667000001151,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.578417000000627,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.625542000001587,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 507.2543340000011,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 507.3617090000007,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 1008.3142500000031,
+          "suggestions": [
+            "NEW"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "run": 4,
+      "success": true,
+      "failure": null,
+      "durationMs": 1219.1049999999996,
+      "observedDebounceMs": null,
+      "requestCount": 2,
+      "selectedMs": null,
+      "newerResolvedMs": 1016.3822919999984,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 7.2927920000001905,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "NEW",
+          "timeMs": 515.1071249999986,
+          "targetOffsetMs": null
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 508.1959999999999,
+          "abortedMs": 515.224041999998,
+          "resolvedMs": 1117.6322919999984
+        },
+        {
+          "query": "NEW",
+          "startMs": 1016.3027499999989,
+          "abortedMs": 1219.054458999999,
+          "resolvedMs": 1016.3822919999984
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 5.758583999999246,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.425500000001193,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.508499999999913,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 515.4831669999985,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 515.5647089999984,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 1016.5982089999998,
+          "suggestions": [
+            "NEW"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "run": 5,
+      "success": true,
+      "failure": null,
+      "durationMs": 1219.9249999999993,
+      "observedDebounceMs": null,
+      "requestCount": 2,
+      "selectedMs": null,
+      "newerResolvedMs": 1017.8568330000016,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 5.230708000002778,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "NEW",
+          "timeMs": 515.3459580000017,
+          "targetOffsetMs": null
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 506.2154580000024,
+          "abortedMs": 515.4380000000019,
+          "resolvedMs": 1118.4130000000005
+        },
+        {
+          "query": "NEW",
+          "startMs": 1016.6391250000015,
+          "abortedMs": 1219.8665830000027,
+          "resolvedMs": 1017.8568330000016
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 5.156041000002006,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 5.28412500000195,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 5.332333000002109,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 515.6555000000008,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 515.744375000002,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 1018.0533749999995,
+          "suggestions": [
+            "NEW"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "run": 6,
+      "success": true,
+      "failure": null,
+      "durationMs": 1227.7658749999973,
+      "observedDebounceMs": null,
+      "requestCount": 2,
+      "selectedMs": null,
+      "newerResolvedMs": 1025.137917,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 5.535041999999521,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "NEW",
+          "timeMs": 515.507916999999,
+          "targetOffsetMs": null
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 505.3869999999988,
+          "abortedMs": 515.5970839999973,
+          "resolvedMs": 1126.2756249999984
+        },
+        {
+          "query": "NEW",
+          "startMs": 1015.020999999997,
+          "abortedMs": 1227.710791999998,
+          "resolvedMs": 1025.137917
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 5.4418339999974705,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 5.599291999998968,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 5.6473339999975,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 515.8066249999974,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 515.8997920000002,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 1025.3968749999985,
+          "suggestions": [
+            "NEW"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "run": 7,
+      "success": true,
+      "failure": null,
+      "durationMs": 1209.7291669999977,
+      "observedDebounceMs": null,
+      "requestCount": 2,
+      "selectedMs": null,
+      "newerResolvedMs": 1007.3813749999972,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 5.794624999998632,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "NEW",
+          "timeMs": 507.17249999999694,
+          "targetOffsetMs": null
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 507.1001249999972,
+          "abortedMs": 507.229583999997,
+          "resolvedMs": 1108.805375
+        },
+        {
+          "query": "NEW",
+          "startMs": 1007.3165840000001,
+          "abortedMs": 1209.6722090000003,
+          "resolvedMs": 1007.3813749999972
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 5.719958999998198,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 5.858083999999508,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 5.906333999999333,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 507.4907089999979,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 507.57012499999837,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 1007.5868749999972,
+          "suggestions": [
+            "NEW"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "run": 8,
+      "success": true,
+      "failure": null,
+      "durationMs": 1224.9240419999987,
+      "observedDebounceMs": null,
+      "requestCount": 2,
+      "selectedMs": null,
+      "newerResolvedMs": 1022.5798749999994,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 6.040958999998111,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "NEW",
+          "timeMs": 516.473958999999,
+          "targetOffsetMs": null
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 505.32337499999994,
+          "abortedMs": 516.6147089999977,
+          "resolvedMs": 1123.2403749999976
+        },
+        {
+          "query": "NEW",
+          "startMs": 1017.038833999999,
+          "abortedMs": 1224.8479589999988,
+          "resolvedMs": 1022.5798749999994
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 5.952374999997119,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.0992089999999735,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.147958999998082,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 517.11175,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 517.2030419999974,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 1022.9172919999983,
+          "suggestions": [
+            "NEW"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "run": 9,
+      "success": true,
+      "failure": null,
+      "durationMs": 1223.955167,
+      "observedDebounceMs": null,
+      "requestCount": 2,
+      "selectedMs": null,
+      "newerResolvedMs": 1021.0873749999992,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 8.29491699999926,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "NEW",
+          "timeMs": 517.966375,
+          "targetOffsetMs": null
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 508.81795799999963,
+          "abortedMs": 518.0532079999975,
+          "resolvedMs": 1122.448916999998
+        },
+        {
+          "query": "NEW",
+          "startMs": 1019.864207999999,
+          "abortedMs": 1223.8908749999973,
+          "resolvedMs": 1021.0873749999992
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 8.152707999997801,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 8.368249999999534,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 8.424541999997018,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 518.2591249999969,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 518.343417,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 1021.2842919999966,
+          "suggestions": [
+            "NEW"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "run": 10,
+      "success": true,
+      "failure": null,
+      "durationMs": 1227.9219169999997,
+      "observedDebounceMs": null,
+      "requestCount": 2,
+      "selectedMs": null,
+      "newerResolvedMs": 1024.6547080000018,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 6.196332999999868,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "NEW",
+          "timeMs": 516.7196250000015,
+          "targetOffsetMs": null
+        }
+      ],
+      "selections": [],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 506.614625000002,
+          "abortedMs": 516.8292079999992,
+          "resolvedMs": 1126.2637080000022
+        },
+        {
+          "query": "NEW",
+          "startMs": 1017.7510000000002,
+          "abortedMs": 1227.8621669999993,
+          "resolvedMs": 1024.6547080000018
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.095042000000831,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.2676250000004075,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.317167000001064,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 517.0331250000017,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 517.1055000000015,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 1024.9622920000002,
+          "suggestions": [
+            "NEW"
+          ],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "run": 1,
+      "success": true,
+      "failure": null,
+      "durationMs": 1213.2265000000007,
+      "observedDebounceMs": null,
+      "requestCount": 1,
+      "selectedMs": 510.3010830000021,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 8.82050000000163,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [
+        {
+          "timeMs": 510.3010830000021,
+          "address": "SELECTED"
+        }
+      ],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 510.1769999999997,
+          "abortedMs": 510.36937500000204,
+          "resolvedMs": 611.7550410000003
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 8.692332999999053,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 8.90912500000195,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 8.976582999999664,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 510.4935409999998,
+          "suggestions": [],
+          "selected": "SELECTED",
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "run": 2,
+      "success": true,
+      "failure": null,
+      "durationMs": 1208.3440840000003,
+      "observedDebounceMs": null,
+      "requestCount": 1,
+      "selectedMs": 506.13129200000185,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 6.435124999999971,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [
+        {
+          "timeMs": 506.13129200000185,
+          "address": "SELECTED"
+        }
+      ],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 506.04487500000323,
+          "abortedMs": 506.20570900000166,
+          "resolvedMs": 607.3693340000027
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.355834000001778,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.491125000000466,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.534042000002955,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 506.39941700000054,
+          "suggestions": [],
+          "selected": "SELECTED",
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "run": 3,
+      "success": true,
+      "failure": null,
+      "durationMs": 1211.7459589999999,
+      "observedDebounceMs": null,
+      "requestCount": 1,
+      "selectedMs": 508.72912500000166,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 5.60479199999827,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [
+        {
+          "timeMs": 508.72912500000166,
+          "address": "SELECTED"
+        }
+      ],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 506.36462499999834,
+          "abortedMs": 508.84249999999884,
+          "resolvedMs": 610.2185419999987
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 5.527750000001106,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 5.666583999998693,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 5.709584000000177,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 509.03462500000023,
+          "suggestions": [],
+          "selected": "SELECTED",
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "run": 4,
+      "success": true,
+      "failure": null,
+      "durationMs": 1216.9649170000012,
+      "observedDebounceMs": null,
+      "requestCount": 1,
+      "selectedMs": 513.9079170000005,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 6.350000000002183,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [
+        {
+          "timeMs": 513.9079170000005,
+          "address": "SELECTED"
+        }
+      ],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 507.06695799999943,
+          "abortedMs": 513.9983749999992,
+          "resolvedMs": 615.3515420000003
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.255917000002228,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.412667000000511,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.464167000001908,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 514.1881250000006,
+          "suggestions": [],
+          "selected": "SELECTED",
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "run": 5,
+      "success": true,
+      "failure": null,
+      "durationMs": 1215.3350000000028,
+      "observedDebounceMs": null,
+      "requestCount": 1,
+      "selectedMs": 512.1692920000023,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 7.846333000001323,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [
+        {
+          "timeMs": 512.1692920000023,
+          "address": "SELECTED"
+        }
+      ],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 509.77170800000385,
+          "abortedMs": 512.2567920000038,
+          "resolvedMs": 613.7266249999993
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 7.66570800000045,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.94208300000173,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 8.00158300000112,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 512.4604169999984,
+          "suggestions": [],
+          "selected": "SELECTED",
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "run": 6,
+      "success": true,
+      "failure": null,
+      "durationMs": 1217.9683339999974,
+      "observedDebounceMs": null,
+      "requestCount": 1,
+      "selectedMs": 515.319875000001,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 6.786667000000307,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [
+        {
+          "timeMs": 515.319875000001,
+          "address": "SELECTED"
+        }
+      ],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 507.39887499999895,
+          "abortedMs": 515.4709999999977,
+          "resolvedMs": 616.7909999999974
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.6842089999991,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.855000000003201,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.907959000003757,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 515.7563749999972,
+          "suggestions": [],
+          "selected": "SELECTED",
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "run": 7,
+      "success": true,
+      "failure": null,
+      "durationMs": 1217.2266249999957,
+      "observedDebounceMs": null,
+      "requestCount": 1,
+      "selectedMs": 515.2666659999959,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 7.19433299999946,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [
+        {
+          "timeMs": 515.2666659999959,
+          "address": "SELECTED"
+        }
+      ],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 507.2811659999934,
+          "abortedMs": 515.3974159999998,
+          "resolvedMs": 616.7771659999999
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 7.117624999998952,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.267790999998397,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.315707999994629,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 515.5989999999947,
+          "suggestions": [],
+          "selected": "SELECTED",
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "run": 8,
+      "success": true,
+      "failure": null,
+      "durationMs": 1214.8971670000028,
+      "observedDebounceMs": null,
+      "requestCount": 1,
+      "selectedMs": 512.0885419999977,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 6.980959000000439,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [
+        {
+          "timeMs": 512.0885419999977,
+          "address": "SELECTED"
+        }
+      ],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 508.5271670000002,
+          "abortedMs": 512.2172920000012,
+          "resolvedMs": 613.7582919999986
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.897749999996449,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.04045899999619,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.085624999999709,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 512.4876670000012,
+          "suggestions": [],
+          "selected": "SELECTED",
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "run": 9,
+      "success": true,
+      "failure": null,
+      "durationMs": 1211.5966670000053,
+      "observedDebounceMs": null,
+      "requestCount": 1,
+      "selectedMs": 508.68429200000537,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 7.3651670000035665,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [
+        {
+          "timeMs": 508.68429200000537,
+          "address": "SELECTED"
+        }
+      ],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 508.61037500000384,
+          "abortedMs": 508.7546250000014,
+          "resolvedMs": 610.1397080000024
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 6.729583000000275,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.466833000005863,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.525832999999693,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 508.94429200000013,
+          "suggestions": [],
+          "selected": "SELECTED",
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "run": 10,
+      "success": true,
+      "failure": null,
+      "durationMs": 1209.839374999996,
+      "observedDebounceMs": null,
+      "requestCount": 1,
+      "selectedMs": 506.7533340000009,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "OLD",
+          "timeMs": 6.314916999996058,
+          "targetOffsetMs": 0
+        }
+      ],
+      "selections": [
+        {
+          "timeMs": 506.7533340000009,
+          "address": "SELECTED"
+        }
+      ],
+      "calls": [
+        {
+          "query": "OLD",
+          "startMs": 506.6964169999992,
+          "abortedMs": 506.82145899999887,
+          "resolvedMs": 608.1959999999963
+        }
+      ],
+      "commits": [
+        {
+          "timeMs": 5.349374999997963,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.4064999999973224,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.4689999999973224,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 506.9933749999982,
+          "suggestions": [],
+          "selected": "SELECTED",
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "E",
+      "run": 1,
+      "success": true,
+      "failure": null,
+      "durationMs": 760.9058329999971,
+      "observedDebounceMs": null,
+      "requestCount": 0,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800",
+          "timeMs": 7.498375000002852,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "",
+          "timeMs": 108.86866600000212,
+          "targetOffsetMs": 100
+        }
+      ],
+      "selections": [],
+      "calls": [],
+      "commits": [
+        {
+          "timeMs": 7.135041000001365,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.594875000002503,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.661000000000058,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 109.2911660000027,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "E",
+      "run": 2,
+      "success": true,
+      "failure": null,
+      "durationMs": 761.140625,
+      "observedDebounceMs": null,
+      "requestCount": 0,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800",
+          "timeMs": 7.319541999997455,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "",
+          "timeMs": 108.68883399999322,
+          "targetOffsetMs": 100
+        }
+      ],
+      "selections": [],
+      "calls": [],
+      "commits": [
+        {
+          "timeMs": 7.195416999995359,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.388708999998926,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.451249999998254,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 109.32366699999693,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "E",
+      "run": 3,
+      "success": true,
+      "failure": null,
+      "durationMs": 762.4677079999965,
+      "observedDebounceMs": null,
+      "requestCount": 0,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800",
+          "timeMs": 9.280666999999085,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "",
+          "timeMs": 110.62620799999422,
+          "targetOffsetMs": 100
+        }
+      ],
+      "selections": [],
+      "calls": [],
+      "commits": [
+        {
+          "timeMs": 9.204124999996566,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 9.338749999995343,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 9.385916999999608,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 111.00616699999955,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "E",
+      "run": 4,
+      "success": true,
+      "failure": null,
+      "durationMs": 759.1540420000019,
+      "observedDebounceMs": null,
+      "requestCount": 0,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800",
+          "timeMs": 5.420875000003434,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "",
+          "timeMs": 106.80950000000303,
+          "targetOffsetMs": 100
+        }
+      ],
+      "selections": [],
+      "calls": [],
+      "commits": [
+        {
+          "timeMs": 5.3435000000026776,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 5.481167000005371,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 5.567208000000392,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 107.10025000000314,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "E",
+      "run": 5,
+      "success": true,
+      "failure": null,
+      "durationMs": 761.6894170000014,
+      "observedDebounceMs": null,
+      "requestCount": 0,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800",
+          "timeMs": 8.901749999997264,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "",
+          "timeMs": 110.15487500000017,
+          "targetOffsetMs": 100
+        }
+      ],
+      "selections": [],
+      "calls": [],
+      "commits": [
+        {
+          "timeMs": 8.54070800000045,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 9.016457999998238,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 9.083207999996375,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 110.72408300000097,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "E",
+      "run": 6,
+      "success": true,
+      "failure": null,
+      "durationMs": 759.3240000000005,
+      "observedDebounceMs": null,
+      "requestCount": 0,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800",
+          "timeMs": 6.506083000000217,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "",
+          "timeMs": 107.7123750000028,
+          "targetOffsetMs": 100
+        }
+      ],
+      "selections": [],
+      "calls": [],
+      "commits": [
+        {
+          "timeMs": 6.4288330000053975,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.559124999999767,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.597333000005165,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 107.85475000000588,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "E",
+      "run": 7,
+      "success": true,
+      "failure": null,
+      "durationMs": 759.5828750000001,
+      "observedDebounceMs": null,
+      "requestCount": 0,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800",
+          "timeMs": 6.280707999998413,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "",
+          "timeMs": 107.33662499999627,
+          "targetOffsetMs": 100
+        }
+      ],
+      "selections": [],
+      "calls": [],
+      "commits": [
+        {
+          "timeMs": 6.193624999999884,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 6.33066599999438,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.371749999998428,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 107.62108299999818,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "E",
+      "run": 8,
+      "success": true,
+      "failure": null,
+      "durationMs": 757.2382499999949,
+      "observedDebounceMs": null,
+      "requestCount": 0,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800",
+          "timeMs": 5.907374999995227,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "",
+          "timeMs": 107.24412499999744,
+          "targetOffsetMs": 100
+        }
+      ],
+      "selections": [],
+      "calls": [],
+      "commits": [
+        {
+          "timeMs": 5.8145000000004075,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 5.97979199999827,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 6.040499999995518,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 107.51087499999994,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "E",
+      "run": 9,
+      "success": true,
+      "failure": null,
+      "durationMs": 760.3331249999974,
+      "observedDebounceMs": null,
+      "requestCount": 0,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800",
+          "timeMs": 7.2557919999962905,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "",
+          "timeMs": 108.79991699999664,
+          "targetOffsetMs": 100
+        }
+      ],
+      "selections": [],
+      "calls": [],
+      "commits": [
+        {
+          "timeMs": 7.053874999997788,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 7.37187499999709,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 7.439332999994804,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 109.32208299999911,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "case": "E",
+      "run": 10,
+      "success": true,
+      "failure": null,
+      "durationMs": 757.0425830000022,
+      "observedDebounceMs": null,
+      "requestCount": 0,
+      "selectedMs": null,
+      "newerResolvedMs": null,
+      "inputs": [
+        {
+          "query": "800",
+          "timeMs": 5.742708000005223,
+          "targetOffsetMs": 0
+        },
+        {
+          "query": "",
+          "timeMs": 106.24387500000012,
+          "targetOffsetMs": 100
+        }
+      ],
+      "selections": [],
+      "calls": [],
+      "commits": [
+        {
+          "timeMs": 5.6695420000032755,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        },
+        {
+          "timeMs": 5.790333000004466,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 5.831417000001238,
+          "suggestions": [],
+          "selected": null,
+          "loading": true,
+          "error": null
+        },
+        {
+          "timeMs": 106.50825000000623,
+          "suggestions": [],
+          "selected": null,
+          "loading": false,
+          "error": null
+        }
+      ]
+    }
+  ]
+}
