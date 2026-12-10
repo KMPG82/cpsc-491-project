@@ -20,6 +20,7 @@ import {
 } from "@/hooks/useAddressAutocomplete";
 import { useUiCommitTiming } from "@/hooks/useUiCommitTiming";
 import type { Location } from "@/types/location";
+import { beginHandoff } from "@/utilities/handoffTiming";
 import { lyftUrls, openRideApp, uberUrls } from "@/utilities/rideshare";
 
 type RideLocations = { pickup: Location; destination: Location };
@@ -193,8 +194,12 @@ export default function rideshare() {
   };
 
   const handleOpenRide = async (provider: "Uber" | "Lyft") => {
+    const handoffTiming = beginHandoff(provider);
     const pair = confirmedRef.current;
-    if (!pair || handoffInProgress.current) return;
+    if (!pair || handoffInProgress.current) {
+      handoffTiming?.guarded();
+      return;
+    }
     handoffInProgress.current = true;
     setOpeningProvider(true);
     try {
@@ -202,8 +207,9 @@ export default function rideshare() {
         provider === "Uber"
           ? uberUrls(pair.pickup, pair.destination)
           : lyftUrls(pair.pickup, pair.destination);
-      await openRideApp(urls);
+      await openRideApp(urls, handoffTiming);
     } catch {
+      handoffTiming?.internalFailure();
       Alert.alert(
         `Could not open ${provider}`,
         "Could not open the app or its website. Please try again.",

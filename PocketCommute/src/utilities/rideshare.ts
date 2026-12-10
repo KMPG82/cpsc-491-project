@@ -1,5 +1,6 @@
 import * as Linking from 'expo-linking';
 
+import type { HandoffTiming } from '@/utilities/handoffTiming';
 import type { Location } from '@/types/location';
 
 type RideUrls = {
@@ -40,11 +41,20 @@ export function lyftUrls(pickup: Location, destination: Location): RideUrls {
   };
 }
 
-export async function openRideApp({ app, web }: RideUrls): Promise<void> {
+export async function openRideApp({ app, web }: RideUrls, timing?: HandoffTiming): Promise<void> {
   try {
     await Linking.openURL(app);
+    timing?.nativeSettled('resolved');
   } catch {
+    timing?.nativeSettled('rejected');
     // Let a failed web fallback reject so the screen can display the error.
-    await Linking.openURL(web);
+    timing?.fallbackStarted();
+    try {
+      await Linking.openURL(web);
+      timing?.fallbackSettled('resolved');
+    } catch (error) {
+      timing?.fallbackSettled('rejected');
+      throw error;
+    }
   }
 }
