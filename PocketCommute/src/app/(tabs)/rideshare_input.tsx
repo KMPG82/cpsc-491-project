@@ -18,6 +18,7 @@ import {
   useAddressAutocomplete,
   type AddressAutocompleteState,
 } from "@/hooks/useAddressAutocomplete";
+import { useUiCommitTiming } from "@/hooks/useUiCommitTiming";
 import type { Location } from "@/types/location";
 import { lyftUrls, openRideApp, uberUrls } from "@/utilities/rideshare";
 
@@ -88,7 +89,11 @@ export default function rideshare() {
 
   let mapCenterCoords: Location | null = null;
 
+  const confirmationExpected = useRef<object | null>(null);
+  const confirmationTiming = useUiCommitTiming("PT04-confirmation", confirmed ? confirmationExpected.current : null, !!confirmed);
+
   const invalidateConfirmation = () => {
+    confirmationTiming.fail("edited");
     confirmedRef.current = null;
     setConfirmed(null);
     setShowDetails(false);
@@ -147,7 +152,13 @@ export default function rideshare() {
   });
 
   const handleConfirm = () => {
-    if (handoffInProgress.current || confirmedRef.current) return;
+    const timingToken = {};
+    confirmationTiming.begin(timingToken);
+    confirmationExpected.current = timingToken;
+    if (handoffInProgress.current || confirmedRef.current) {
+      confirmationTiming.fail("guarded");
+      return;
+    }
 
     let pickupLocation: Location | null = null;
     let destinationLocation: Location | null = null;
@@ -165,6 +176,7 @@ export default function rideshare() {
     }
 
     if (!pickupLocation || !destinationLocation) {
+      confirmationTiming.fail("invalid-selection");
       Alert.alert(
         "Select both locations",
         "Choose an address or drag both markers to select your pickup and destination.",
@@ -223,11 +235,13 @@ export default function rideshare() {
           </Text>
         </View>
         <AddressAutocomplete
+          timingTest="PT03-pickup"
           label="Pickup (blue)"
           placeholder="Enter a pickup address"
           autocomplete={fieldState(pickup, "pickup")}
         />
         <AddressAutocomplete
+          timingTest="PT03-destination"
           label="Drop-off (red)"
           placeholder="Enter a drop-off address"
           autocomplete={fieldState(destination, "destination")}

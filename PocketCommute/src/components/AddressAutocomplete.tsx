@@ -2,19 +2,22 @@ import { useState } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 
 import type { AddressAutocompleteState } from '@/hooks/useAddressAutocomplete';
+import { useUiCommitTiming, type UiTest } from '@/hooks/useUiCommitTiming';
 import { formatAddress } from '@/utilities/formatAddress';
 
 type Props = {
   label: string;
   placeholder?: string;
   autocomplete: AddressAutocompleteState;
+  timingTest?: UiTest;
 };
 
 // Controlled by a separate hook instance for each pickup/destination field.
-export default function AddressAutocomplete({ label, placeholder, autocomplete }: Props) {
+export default function AddressAutocomplete({ label, placeholder, autocomplete, timingTest }: Props) {
   const { text, onChangeText, suggestions, selectedLocation, selectSuggestion, loading, error, hasSearched } = autocomplete;
   const [editing, setEditing] = useState(false);
   const selectedDisplay = selectedLocation ? formatAddress(selectedLocation.formattedAddress) : null;
+  const timing = useUiCommitTiming(timingTest, selectedLocation, !!selectedDisplay && !editing && suggestions.length === 0);
   return (
     <View style={styles.container}>
       <View style={styles.heading}>
@@ -39,7 +42,7 @@ export default function AddressAutocomplete({ label, placeholder, autocomplete }
           placeholder={placeholder}
           placeholderTextColor="#666"
           value={text}
-          onChangeText={onChangeText}
+          onChangeText={(value) => { timing.fail('edited'); onChangeText(value); }}
           autoFocus={editing}
           onBlur={() => setEditing(false)}
           autoCapitalize="words"
@@ -66,7 +69,7 @@ export default function AddressAutocomplete({ label, placeholder, autocomplete }
             key={`${location.placeId ?? `${location.latitude},${location.longitude}`}-${index}`}
             accessibilityRole="button"
             accessibilityLabel={`Select ${label}: ${display.primary}${display.secondary ? ', ' + display.secondary : ''}`}
-            onPress={() => { setEditing(false); selectSuggestion(location); }}
+            onPress={() => { timing.begin(location); setEditing(false); selectSuggestion(location); }}
             style={({ pressed }) => [styles.suggestion, pressed && styles.pressed]}
           >
             <Text style={styles.suggestionPrimary}>{display.primary}</Text>
